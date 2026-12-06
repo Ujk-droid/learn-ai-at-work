@@ -1,0 +1,6 @@
+payment_id,invoice_no,confirmed_by,date,note
+PAY-9035,INV-4247,Ben (Step 01 check),2026-11-02,part payment 50.49; rest of the invoice stays open
+PAY-9036,INV-4242,Ben (Step 01 check),2026-11-02,pays 281.05; the extra 120.00 stays unallocated (8.1)
+PAY-9038,INV-4197,Ben (remittance email 04),2026-11-02,"one transfer for two invoices: 1,395.69"
+PAY-9038,INV-4256,Ben (remittance email 04),2026-11-02,"one transfer for two invoices: 1,442.92"
+PAY-9037,INV-4220,Ben (phone),2026-11-02,Riverside Deli confirmed by phone that OCT STATEMENT pays INV-4220
